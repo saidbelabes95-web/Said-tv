@@ -1,0 +1,22 @@
+{
+  "notice": "Only add streams and films that you own or are explicitly licensed to distribute.",
+  "channels": [
+    {
+      "id": "licensed-channel-1",
+      "name": "قناة تجريبية مرخصة",
+      "country": "DZ",
+      "language": "ar",
+      "streamUrl": "",
+      "rightsProof": "ADD_YOUR_LICENSE_REFERENCE"
+    }
+  ],
+  "movies": [
+    {
+      "id": "licensed-film-1",
+      "title": "فيلم تجريبي مرخص",
+      "posterUrl": "",
+      "playbackUrl": "",
+      "rightsProof": "ADD_YOUR_LICENSE_REFERENCE"
+    }
+  ]
+}

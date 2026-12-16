@@ -1,0 +1,22 @@
+{
+  "notice": "Only add streams and films that you own or are explicitly licensed to distribute.",
+  "channels": [
+    {
+      "id": "licensed-channel-1",
+      "name": "Example licensed channel",
+      "country": "DZ",
+      "language": "ar",
+      "streamUrl": "https://YOUR-LICENSED-HOST/example/master.m3u8",
+      "rightsProof": "YOUR_CONTRACT_OR_LICENSE_REFERENCE"
+    }
+  ],
+  "movies": [
+    {
+      "id": "licensed-film-1",
+      "title": "Example licensed film",
+      "posterUrl": "https://YOUR-LICENSED-HOST/poster.jpg",
+      "playbackUrl": "https://YOUR-LICENSED-HOST/film/master.m3u8",
+      "rightsProof": "YOUR_CONTRACT_OR_LICENSE_REFERENCE"
+    }
+  ]
+}
