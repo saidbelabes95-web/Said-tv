@@ -211,13 +211,20 @@ private fun SaidTvApp() {
 
 @Composable
 private fun NavItem(key: String, label: String, icon: androidx.compose.ui.graphics.vector.ImageVector, selected: String, onSelect: (String) -> Unit) {
-    NavigationBarItem(
-        selected = selected == key,
-        onClick = { onSelect(key) },
-        icon = { Icon(icon, contentDescription = label) },
-        label = { Text(label, fontSize = 11.sp) },
-        colors = NavigationBarItemDefaults.colors(selectedIconColor = Gold, selectedTextColor = Gold, indicatorColor = Navy, unselectedIconColor = Muted, unselectedTextColor = Muted)
-    )
+    val active = selected == key
+    val itemColor = if (active) Gold else Muted
+
+    Column(
+        modifier = Modifier
+            .weight(1f)
+            .clickable { onSelect(key) }
+            .padding(vertical = 8.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
+    ) {
+        Icon(icon, contentDescription = label, tint = itemColor)
+        Text(label, color = itemColor, fontSize = 11.sp)
+    }
 }
 
 @Composable
