@@ -1,22 +1,13 @@
 {
-  "notice": "Only add streams and films that you own or are explicitly licensed to distribute.",
-  "channels": [
-    {
-      "id": "licensed-channel-1",
-      "name": "قناة تجريبية مرخصة",
-      "country": "DZ",
-      "language": "ar",
-      "streamUrl": "",
-      "rightsProof": "ADD_YOUR_LICENSE_REFERENCE"
-    }
-  ],
+  "notice": "Test media only. Replace or remove it before redistribution.",
+  "channels": [],
   "movies": [
     {
-      "id": "licensed-film-1",
-      "title": "فيلم تجريبي مرخص",
-      "posterUrl": "",
-      "playbackUrl": "",
-      "rightsProof": "ADD_YOUR_LICENSE_REFERENCE"
+      "id": "big-buck-bunny-test",
+      "title": "Big Buck Bunny",
+      "posterUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",
+      "playbackUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "rightsProof": "CC BY 3.0 - https://peach.blender.org/about/"
     }
   ]
 }
