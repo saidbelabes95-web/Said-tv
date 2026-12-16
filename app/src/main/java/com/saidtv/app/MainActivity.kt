@@ -216,7 +216,7 @@ private fun NavItem(key: String, label: String, icon: androidx.compose.ui.graphi
 
     Column(
         modifier = Modifier
-            .weight(1f)
+            .fillMaxWidth(0.25f)
             .clickable { onSelect(key) }
             .padding(vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
